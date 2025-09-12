@@ -3,9 +3,8 @@ import Image from 'next/image'
 import { getPayload } from 'payload'
 import React from 'react'
 import { fileURLToPath } from 'url'
-
+import '@styles/global.css'
 import config from '@/payload.config'
-
 export default async function HomePage() {
   const headers = await getHeaders()
   const payloadConfig = await config
